@@ -30,7 +30,3 @@ It reads `messy.csv`, a small made-up sample of house data, and prints:
 
 - Values can't contain commas
 - It prints the clean rows but doesn't save them to a file
-
-## Credits
-
-The first version of the code was written with help from Claude (AI).
