@@ -1,0 +1,17 @@
+city,sqft,bedrooms,price
+Boston,1850,3,410000
+Salem,1400,2,325000
+Boston,N/A,3,398000
+Lowell,1600,3,340000
+Salem,1400,2,325000
+Boston,2100,4,465000
+,1750,3,372000
+Lowell,1500,?,318000
+Boston,99999,3,405000
+Salem,1650,3,351000
+Boston,1950,4,
+Lowell,1450,2,305000
+Boston,1850,3,410000
+Salem,1700,N/A,360000
+Boston,2000,4,442000
+Lowell,1550,3,329000
